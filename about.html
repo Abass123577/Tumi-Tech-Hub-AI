@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Us - LearnForward NGO</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#308ce8",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- TopNavBar Component -->
+            <header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+                <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40">
+                    <div
+                        class="flex items-center justify-between whitespace-nowrap border-b border-slate-200 dark:border-slate-800 py-3">
+                        <div class="flex items-center gap-4 text-[#0e141b] dark:text-slate-50">
+                            <div class="size-6 text-primary">
+                                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <h2
+                                class="text-[#0e141b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">
+                                LearnForward NGO</h2>
+                        </div>
+                        <div class="hidden md:flex flex-1 justify-end gap-8">
+                            <nav class="flex items-center gap-9">
+                                <a class="text-[#0e141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Home</a>
+                                <a class="text-primary dark:text-primary text-sm font-bold leading-normal"
+                                    href="#">About Us</a>
+                                <a class="text-[#0e141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Our Work</a>
+                                <a class="text-[#0e141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Get Involved</a>
+                                <a class="text-[#0e141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Contact</a>
+                            </nav>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+                                <span class="truncate">Donate</span>
+                            </button>
+                        </div>
+                        <button class="md:hidden text-[#0e141b] dark:text-slate-50">
+                            <span class="material-symbols-outlined">menu</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+            <main class="flex-1">
+                <!-- Hero Section -->
+                <section class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-10 sm:py-20">
+                    <div class="mx-auto max-w-7xl">
+                        <div class="@container">
+                            <div class="@[480px]:p-4">
+                                <div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center text-center px-4 py-10 @[480px]:px-10"
+                                    data-alt="A teacher and a young student smiling while working together on a tablet in a brightly lit classroom."
+                                    style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCuX53ykoMBSnPts08_9NthfU2hPrLd1Oyb3Tkuzv_D4rZoP1y8tANDpRYZTxEzQ1x_yf4bxC69LU3hQ6UWWtnTErZaz4jFUnJJV94Ds0FzvHKZs8WuM2d-znI2hiJJNKsphSzk1xEAexdcjKylbWn9wFI2Z3VKEfhibFu4DnxY8MMScATMgCam5xppvITutdfoiIXZf7yz3w0h8uJv8PqSh64kDGz7QWi8lPUGPiX_YYtg2Y_NB8T6PFQ8SnL3PDQ2-lTmrKCxXI0");'>
+                                    <div class="flex flex-col gap-4 max-w-3xl">
+                                        <h1
+                                            class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                            About Us: Empowering Every Child to Learn</h1>
+                                        <p
+                                            class="text-slate-200 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
+                                            We are dedicated to creating a world where every child with learning
+                                            difficulties has the opportunity to thrive, and every teacher has the tools
+                                            to make it happen.</p>
+                                    </div>
+                                    <div class="flex-wrap gap-3 flex">
+                                        <button
+                                            class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:opacity-90 transition-opacity">
+                                            <span class="truncate">Get Involved</span>
+                                        </button>
+                                        <button
+                                            class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-background-light text-[#0e141b] text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-slate-200 transition-colors">
+                                            <span class="truncate">Our Programs</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Feature Section -->
+                <section class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-10 sm:py-20 bg-white dark:bg-slate-900">
+                    <div class="mx-auto max-w-7xl">
+                        <div class="flex flex-col gap-10 @container">
+                            <div class="flex flex-col gap-4 text-center items-center">
+                                <h2
+                                    class="text-[#0e141b] dark:text-slate-50 tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-2xl">
+                                    Our Mission, Vision, and Values</h2>
+                                <p
+                                    class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal max-w-3xl">
+                                    We are dedicated to creating a world where every child has the opportunity to
+                                    thrive. Our work is guided by a clear mission, a hopeful vision, and our core
+                                    values.</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-0">
+                                <div
+                                    class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark p-6 flex-col">
+                                    <div class="text-primary"><span class="material-symbols-outlined"
+                                            style="font-size: 32px;">rocket_launch</span></div>
+                                    <div class="flex flex-col gap-2">
+                                        <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-bold leading-tight">
+                                            Our Mission</h3>
+                                        <p
+                                            class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">
+                                            To provide accessible resources and support for children with learning
+                                            difficulties, fostering an environment of growth and confidence.</p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark p-6 flex-col">
+                                    <div class="text-primary"><span class="material-symbols-outlined"
+                                            style="font-size: 32px;">visibility</span></div>
+                                    <div class="flex flex-col gap-2">
+                                        <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-bold leading-tight">
+                                            Our Vision</h3>
+                                        <p
+                                            class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">
+                                            A future where inclusive education is the norm, and every teacher is
+                                            equipped to support diverse learning needs.</p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark p-6 flex-col">
+                                    <div class="text-primary"><span class="material-symbols-outlined"
+                                            style="font-size: 32px;">favorite</span></div>
+                                    <div class="flex flex-col gap-2">
+                                        <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-bold leading-tight">
+                                            Our Values</h3>
+                                        <p
+                                            class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">
+                                            We believe in inclusivity, empowerment, and collaboration to create lasting
+                                            change for children and communities.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Timeline Section -->
+                <section class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-10 sm:py-20">
+                    <div class="mx-auto max-w-3xl flex flex-col items-center gap-10">
+                        <div class="flex flex-col gap-4 text-center">
+                            <h2
+                                class="text-[#0e141b] dark:text-slate-50 text-[32px] font-bold leading-tight tracking-[-0.015em]">
+                                Our Story</h2>
+                            <p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">From a
+                                simple idea to a thriving community, our journey has been driven by a passion for
+                                inclusive education and the belief that every child deserves to succeed.</p>
+                        </div>
+                        <div class="w-full grid grid-cols-[40px_1fr] gap-x-4">
+                            <div class="flex flex-col items-center gap-2 pt-3">
+                                <div class="text-primary"><span class="material-symbols-outlined"
+                                        style="font-size: 32px;">lightbulb</span></div>
+                                <div class="w-0.5 bg-slate-300 dark:bg-slate-700 h-full grow"></div>
+                            </div>
+                            <div class="flex flex-1 flex-col pb-10">
+                                <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">2018
+                                </p>
+                                <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-medium leading-normal">The
+                                    Spark of an Idea</h3>
+                                <p class="text-slate-600 dark:text-slate-400 mt-1">Our founders, a group of educators
+                                    and parents, identified a critical gap in support for children with learning
+                                    difficulties in local schools.</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2">
+                                <div class="w-0.5 bg-slate-300 dark:bg-slate-700 h-full grow"></div>
+                            </div>
+                            <div class="flex flex-1 flex-col pb-10">
+                                <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">2019
+                                </p>
+                                <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-medium leading-normal">First
+                                    Community Workshop</h3>
+                                <p class="text-slate-600 dark:text-slate-400 mt-1">We held our first free workshop for
+                                    parents and teachers, providing practical strategies and building a supportive
+                                    community network.</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2">
+                                <div class="w-0.5 bg-slate-300 dark:bg-slate-700 h-full grow"></div>
+                            </div>
+                            <div class="flex flex-1 flex-col pb-10">
+                                <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">2021
+                                </p>
+                                <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-medium leading-normal">Launch
+                                    of Teacher Training Program</h3>
+                                <p class="text-slate-600 dark:text-slate-400 mt-1">Our accredited training program was
+                                    launched, empowering educators with specialized skills for inclusive classroom
+                                    environments.</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2 pb-3">
+                                <div class="text-primary"><span class="material-symbols-outlined"
+                                        style="font-size: 32px;">emoji_events</span></div>
+                            </div>
+                            <div class="flex flex-1 flex-col">
+                                <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">2023
+                                </p>
+                                <h3 class="text-[#0e141b] dark:text-slate-50 text-lg font-medium leading-normal">
+                                    Celebrating 1,000 Children Supported</h3>
+                                <p class="text-slate-600 dark:text-slate-400 mt-1">We reached a major milestone, having
+                                    directly supported over 1,000 children through our programs and partnerships.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Team Section -->
+                <section class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-10 sm:py-20 bg-white dark:bg-slate-900">
+                    <div class="mx-auto max-w-7xl">
+                        <div class="flex flex-col gap-10">
+                            <div class="flex flex-col gap-4 text-center items-center">
+                                <h2
+                                    class="text-[#0e141b] dark:text-slate-50 text-[32px] font-bold leading-tight tracking-[-0.015em]">
+                                    Meet Our Team</h2>
+                                <p
+                                    class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal max-w-3xl">
+                                    We are a passionate group of educators, specialists, and advocates dedicated to
+                                    making a difference in the lives of children.</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                                <div class="flex flex-col items-center text-center gap-4">
+                                    <img class="size-40 rounded-full object-cover"
+                                        data-alt="Professional headshot of John Doe, a smiling man with short brown hair."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLGJ9ftgkbiBdQ1mYyfaY81meFuxXDAS6aCUJ_Z2A4m1EZFGyZIa4jcUHJYaekA-RhK1i4vo_Ff_qvav_r5KDtHmCqC111_jHVRZa5RIlih8ryd45C1aYAqPWHClZZtSd713nu3ImltnQUQ_7GH3_iaRxrLiBIgrIJomphZxtM_zISMCnfKPBPTaFrV_pg6hrfBS1rR0y-uhGyP07-TSFr-eOcVrE-nPHckDd5b8fMoEVlg8Q4qwXf_p-9EusIUZUYQ0kXuiXTm4o" />
+                                    <div>
+                                        <h4 class="text-lg font-bold text-[#0e141b] dark:text-slate-50">Dr. Alisha Chen
+                                        </h4>
+                                        <p class="text-primary text-sm font-medium">Founder &amp; Executive Director</p>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col items-center text-center gap-4">
+                                    <img class="size-40 rounded-full object-cover"
+                                        data-alt="Professional headshot of Jane Smith, a woman with curly black hair."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO62u_Lal-dmziyfo3No9PRXuWt-H6qS-lr4zH4hfKyt1bJjeeA1ZXMLpAJEjKsZtDiuY1iqxigOM6YYRfQKPBQe33mIDa_GfBqrPx9FFSzbLZhfZVaDWjifPoGWbK6Kpokt_fD2YEIij3As3E9GXWnLf6fIoZrL23HeJt3ZDGbl6AS6HnbZv-FfrWfqWm9BAgAQNWXkcONqgth5rTxGumDrighu0SCatKXDRj1jR-f7aCOGwHZ1gkMitGihhSRDE5I2Hqjp71l54" />
+                                    <div>
+                                        <h4 class="text-lg font-bold text-[#0e141b] dark:text-slate-50">Michael Brooks
+                                        </h4>
+                                        <p class="text-primary text-sm font-medium">Director of Programs</p>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col items-center text-center gap-4">
+                                    <img class="size-40 rounded-full object-cover"
+                                        data-alt="Professional headshot of David Lee, a man wearing glasses and a blue shirt."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDybhQYpvCEkl7Kk86VCQUURVtVNk6YfJbhXIieN9TTPd9oGoc99AAbLjrc_538byNZxMBs9_eiEPVRHRLjVi0ikQlb24Zc3oRW46Cjuwl4HCN9CEEtZuufT5fm-3yV7UNMYmmpMq2Bu_w2tZ8GljknxXuz9tiAQhOBfjcMXXP9eT4jvwSnh_Lb0iOYozL8LeMPlZmccTeZgNLqfJMWfEBwYnPuDoC8TigZBiHzky41zHyTcejQ2ruyY-TP_r1SDpnS50Yavy4ueEo" />
+                                    <div>
+                                        <h4 class="text-lg font-bold text-[#0e141b] dark:text-slate-50">Sarah Jenkins
+                                        </h4>
+                                        <p class="text-primary text-sm font-medium">Lead Educational Psychologist</p>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col items-center text-center gap-4">
+                                    <img class="size-40 rounded-full object-cover"
+                                        data-alt="Professional headshot of Emily White, a smiling woman with long blonde hair."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8W2pCqcz4BMFAR8f4TyN6shqAo4SPJY8J2AWosqZvghz5B5U4KQWLokKlZ4f3ttcL3aFTenN19tlsAefFHph6QsaFIuSERTzStO-2wgWw9gCa4B51WQE_0xlm9jkAwP_NjEyc1V_PyunQf9WYvVVLVBqiQhkZo90sfOyh4_Hn6SS98eD2WAYWVgui2pHxA6UmmeP7qagComJJT0O5DEAghgxjc-EtaFTL22aiHfO0rUGIR2cvvayyWt_70MpnTs_ePAPGR1aJlgI" />
+                                    <div>
+                                        <h4 class="text-lg font-bold text-[#0e141b] dark:text-slate-50">David Rodriguez
+                                        </h4>
+                                        <p class="text-primary text-sm font-medium">Community Outreach Coordinator</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Impact Section -->
+                <section class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-10 sm:py-20">
+                    <div class="mx-auto max-w-7xl">
+                        <div class="flex flex-col lg:flex-row items-center gap-12">
+                            <div class="flex-1">
+                                <img class="rounded-xl object-cover w-full h-auto"
+                                    data-alt="A diverse group of young students engaged in a classroom activity, raising their hands with enthusiasm."
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyEMRp0WCYJgj5GLpfaz32s2p6F7zRPRgWHYCsH9WhzVkh1z_A8Hj9HAJzuj6Gyje6_ruJPFz_Vu9YN1w28MxQtPui5H5yGoMwRh1YoJvv3f_BB9XaI-MyLAvLQTwTGQClXRPPhAdotC5rn3SBEsgPwNnEf71hAp12r_nUnkGj5S5bu_rveu38XMMTQ3iBy4mraraOIcOZZS0yZbBljIBN2mROdBZ6VdBPNFsk5k-n2rZj5hesE-lwf9d32Syct3XzO5e8uZrCn4Q" />
+                            </div>
+                            <div class="flex-1 flex flex-col gap-8">
+                                <div class="flex flex-col gap-4">
+                                    <h2
+                                        class="text-[#0e141b] dark:text-slate-50 text-[32px] font-bold leading-tight tracking-[-0.015em]">
+                                        Our Impact in Numbers</h2>
+                                    <p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">
+                                        Every number tells a story of a life changed, a teacher empowered, and a
+                                        community strengthened. We are proud of the progress we've made together.</p>
+                                </div>
+                                <div class="grid grid-cols-2 gap-8">
+                                    <div class="flex flex-col gap-1">
+                                        <p class="text-4xl font-black text-primary">1,200+</p>
+                                        <h4 class="font-semibold text-[#0e141b] dark:text-slate-50">Children Supported
+                                        </h4>
+                                        <p class="text-sm text-slate-600 dark:text-slate-400">through our direct
+                                            intervention programs.</p>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <p class="text-4xl font-black text-primary">350+</p>
+                                        <h4 class="font-semibold text-[#0e141b] dark:text-slate-50">Teachers Trained
+                                        </h4>
+                                        <p class="text-sm text-slate-600 dark:text-slate-400">in inclusive education
+                                            methodologies.</p>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <p class="text-4xl font-black text-primary">50+</p>
+                                        <h4 class="font-semibold text-[#0e141b] dark:text-slate-50">Partner Schools</h4>
+                                        <p class="text-sm text-slate-600 dark:text-slate-400">collaborating to build
+                                            inclusive ecosystems.</p>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <p class="text-4xl font-black text-primary">5,000+</p>
+                                        <h4 class="font-semibold text-[#0e141b] dark:text-slate-50">Community Members
+                                        </h4>
+                                        <p class="text-sm text-slate-600 dark:text-slate-400">engaged through workshops
+                                            and events.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <!-- Footer -->
+            <footer class="bg-slate-800 dark:bg-black text-slate-300">
+                <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-16">
+                    <div class="mx-auto max-w-7xl grid grid-cols-1 md:grid-cols-4 gap-12">
+                        <div class="flex flex-col gap-4 md:col-span-2">
+                            <div class="flex items-center gap-4 text-slate-50">
+                                <div class="size-6 text-primary">
+                                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"
+                                            fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">
+                                    LearnForward NGO</h2>
+                            </div>
+                            <p class="text-sm max-w-sm">Join us in creating a world where every child has the support
+                                they need to reach their full potential.</p>
+                            <div class="flex items-center gap-4 mt-2">
+                                <a class="text-slate-300 hover:text-primary" href="#"><svg class="size-6"
+                                        fill="currentColor" viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.84c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z">
+                                        </path>
+                                    </svg></a>
+                                <a class="text-slate-300 hover:text-primary" href="#"><svg class="size-6"
+                                        fill="currentColor" viewbox="0 0 24 24">
+                                        <path
+                                            d="M22.46 6c-.77.35-1.6.58-2.46.67.88-.53 1.56-1.37 1.88-2.38-.83.49-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98-3.56-.18-6.73-1.89-8.84-4.48-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.58-.7-.02-1.37-.21-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.52 8.52 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z">
+                                        </path>
+                                    </svg></a>
+                                <a class="text-slate-300 hover:text-primary" href="#"><svg class="size-6"
+                                        fill="currentColor" viewbox="0 0 24 24">
+                                        <path
+                                            d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9a1.55 1.55 0 0 0 1.55-1.55V3.55A1.55 1.55 0 0 0 20.45 2zM8.22 19.34H5.25V9.92h2.97v9.42zm-1.48-10.6a1.73 1.73 0 1 1 0-3.46 1.73 1.73 0 0 1 0 3.46zM19.34 19.34h-2.97v-4.5c0-1.07-.02-2.45-1.5-2.45s-1.73 1.17-1.73 2.37v4.58h-2.97V9.92h2.85v1.3h.04c.4-.76 1.37-1.55 2.8-1.55 3 0 3.56 1.98 3.56 4.54v5.13z">
+                                        </path>
+                                    </svg></a>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <h4 class="font-bold text-white">Quick Links</h4>
+                            <nav class="flex flex-col gap-2.5 text-sm">
+                                <a class="hover:text-primary" href="#">About Us</a>
+                                <a class="hover:text-primary" href="#">Our Programs</a>
+                                <a class="hover:text-primary" href="#">Success Stories</a>
+                                <a class="hover:text-primary" href="#">Get Involved</a>
+                                <a class="hover:text-primary" href="#">Contact Us</a>
+                            </nav>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <h4 class="font-bold text-white">Contact</h4>
+                            <div class="flex flex-col gap-2.5 text-sm">
+                                <p>123 Charity Lane, Hope City, 12345</p>
+                                <a class="hover:text-primary"
+                                    href="mailto:info@learnforward.org">info@learnforward.org</a>
+                                <a class="hover:text-primary" href="tel:5551234567">(555) 123-4567</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-t border-slate-700 mt-12 pt-8 text-center text-sm text-slate-400">
+                        <p>© 2024 LearnForward NGO. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>
